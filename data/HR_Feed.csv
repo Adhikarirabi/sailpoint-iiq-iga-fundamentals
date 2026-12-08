@@ -1,0 +1,5 @@
+EmployeeID,FirstName,LastName,Department,Title,Manager,Status,Email
+E1001,Asha,Sharma,Finance,Accountant,E2001,Active,asha.sharma@example.com
+E1002,Ravi,Kumar,IT,Support Engineer,E2002,Active,ravi.kumar@example.com
+E1003,Maya,Patel,HR,HR Specialist,E2003,Active,maya.patel@example.com
+C3001,John,Contractor,IT,Contractor,E2002,Terminated,john.contractor@example.com

@@ -1,0 +1,6 @@
+Application,Entitlement,Description,Risk
+FinanceApp,AP-Create-Payment,Create vendor payment,High
+FinanceApp,AP-Approve-Payment,Approve vendor payment,High
+FinanceApp,Reports-Read,Read finance reports,Low
+ITTools,Admin-Tools-ReadOnly,Read only admin tools,Medium
+HRApp,Payroll-View,View payroll data,High
