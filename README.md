@@ -16,7 +16,13 @@
 
 ## Overall Architecture Overview
 
-![Architecture](images/architecture.png)
+```
+HR Source -> Identity Cubes -> Roles and Entitlements -> SoD Policies
+          -> Access Certification -> Access Requests
+
+Lab 1 Identity Foundation | Lab 2 RBAC and Entitlements
+Lab 3 SoD and Policy Violations | Lab 4 Access Certification
+```
 
 HR Source -> Identity Cubes -> Roles and Entitlements -> SoD Policies -> Access Certification -> Access Requests
 
